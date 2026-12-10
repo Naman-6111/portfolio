@@ -1,0 +1,19 @@
+{
+  "name": "naman-garg-portfolio-fullstack",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Naman Garg portfolio — React (Vite) frontend + Node/Express/MongoDB backend",
+  "type": "module",
+  "scripts": {
+    "install-all": "npm install && npm --prefix server install && npm --prefix client install",
+    "dev:client": "npm --prefix client run dev",
+    "dev:server": "npm --prefix server run dev",
+    "dev": "npx concurrently -k -n client,server -c cyan,magenta \"npm run dev:client\" \"npm run dev:server\"",
+    "build": "npm --prefix client run build",
+    "start": "npm --prefix server start",
+    "seed": "npm --prefix server run seed"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
